@@ -20,3 +20,22 @@ Se cambio el cálculo del tamaño del árbol de O(n) (recursivo) a O(1) usando u
 
 ### Captura 2 
 ![alt text](image-1.png)
+
+## Práctica de Árboles 
+– Practica:  Implementación Genéricos uso de interfaces Comparable
+- Fecha: 06/01/2026
+## Descripcion
+El método search(T value) inicia la búsqueda desde la raíz del árbol.
+Internamente llama a searchRecursive, que:
+Caso base: si el nodo actual es null, significa que el valor no está en el árbol retorna null.
+Comparación: usa compareTo para comparar el valor buscado con el valor del nodo actual.
+Si son iguales retorna el valor encontrado.
+Si el valor buscado es menor continúa la búsqueda en el subárbol izquierdo.
+Si es mayor continúa en el subárbol derecho.
+
+## Evidencias
+### Captura 1 codigo fuente 
+![alt text](image-4.png)
+
+### Captura 2 
+![alt text](src/assets/image3.png)
